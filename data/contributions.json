@@ -1848,12 +1848,17 @@
   },
   {
    "date": "2027-01-01",
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2027-01-02",
    "level": 0,
    "count": 0
   }
  ],
- "total": 227,
- "current_streak": 17,
+ "total": 228,
+ "current_streak": 18,
  "longest_streak": 121,
  "best_day": {
   "date": "2026-06-09",
